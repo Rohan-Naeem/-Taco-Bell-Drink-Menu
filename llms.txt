@@ -7,13 +7,14 @@
 - Home: https://www.tacobelldrinkmenu.site/
 - Title: Taco Bell Drink Menu 2026 | Prices from $2.69, Baja Blast
 - Description: Taco Bell drinks menu for 2026 with prices: fountain drinks from $2.69, Freezes from $3.89, Baja Blast, coffee and calories by size.
-- Baja Blast guide: https://www.tacobelldrinkmenu.site/baja-blast.html
-- Freeze menu: https://www.tacobelldrinkmenu.site/freezes.html
-- Specialty drinks: https://www.tacobelldrinkmenu.site/specialty-drinks.html
-- About: https://www.tacobelldrinkmenu.site/about.html
-- Contact: https://www.tacobelldrinkmenu.site/contact.html
-- Privacy Policy: https://www.tacobelldrinkmenu.site/privacy.html
-- Disclaimer: https://www.tacobelldrinkmenu.site/disclaimer.html
+- Baja Blast guide: https://www.tacobelldrinkmenu.site/baja-blast
+- Freeze menu: https://www.tacobelldrinkmenu.site/freezes
+- Specialty drinks: https://www.tacobelldrinkmenu.site/specialty-drinks
+- Drink sizes: https://www.tacobelldrinkmenu.site/drink-sizes
+- About: https://www.tacobelldrinkmenu.site/about
+- Contact: https://www.tacobelldrinkmenu.site/contact
+- Privacy Policy: https://www.tacobelldrinkmenu.site/privacy
+- Disclaimer: https://www.tacobelldrinkmenu.site/disclaimer
 
 ## What this site covers
 

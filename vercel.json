@@ -1,1 +1,37 @@
-{"redirects":[{"destination":"https://www.tacobelldrinkmenu.site/","has":[{"type":"host","value":"taco-bell-drink-menu.vercel.app"}],"permanent":true,"source":"/"},{"destination":"https://www.tacobelldrinkmenu.site/:path*","has":[{"type":"host","value":"taco-bell-drink-menu.vercel.app"}],"permanent":true,"source":"/:path*"}]}
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/:page.html",
+      "destination": "/:page",
+      "permanent": true
+    },
+    {
+      "destination": "https://www.tacobelldrinkmenu.site/",
+      "has": [
+        {
+          "type": "host",
+          "value": "taco-bell-drink-menu.vercel.app"
+        }
+      ],
+      "permanent": true,
+      "source": "/"
+    },
+    {
+      "destination": "https://www.tacobelldrinkmenu.site/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "taco-bell-drink-menu.vercel.app"
+        }
+      ],
+      "permanent": true,
+      "source": "/:path*"
+    }
+  ]
+}
