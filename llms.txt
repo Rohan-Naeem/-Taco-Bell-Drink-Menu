@@ -11,6 +11,7 @@
 - Freeze menu: https://www.tacobelldrinkmenu.site/freezes
 - Specialty drinks: https://www.tacobelldrinkmenu.site/specialty-drinks
 - Drink sizes: https://www.tacobelldrinkmenu.site/drink-sizes
+- Coffee menu: https://www.tacobelldrinkmenu.site/coffee-menu
 - About: https://www.tacobelldrinkmenu.site/about
 - Contact: https://www.tacobelldrinkmenu.site/contact
 - Privacy Policy: https://www.tacobelldrinkmenu.site/privacy
