@@ -28,7 +28,7 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 90px;
+    scroll-padding-top: 138px;
 }
 
 body {
@@ -2575,4 +2575,57 @@ section[id] {
 }
 .refresh-card .card-link {
     margin-top: 16px;
+}
+
+/* CATEGORY STRIP (home, under sticky header) */
+
+.category-strip {
+    background: var(--purple);
+}
+
+.category-strip-inner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+}
+
+.category-strip-inner::-webkit-scrollbar {
+    display: none;
+}
+
+.category-strip a {
+    flex: 0 0 auto;
+    padding: 6px 16px;
+    border-radius: 999px;
+    color: var(--white);
+    font-size: 0.83rem;
+    font-weight: 700;
+    line-height: 1.4;
+    white-space: nowrap;
+    transition: background var(--transition), color var(--transition);
+}
+
+.category-strip a:hover,
+.category-strip a:focus-visible {
+    background: var(--yellow);
+    color: var(--black);
+}
+
+.category-strip a:focus-visible {
+    outline: 2px solid var(--white);
+    outline-offset: 2px;
+}
+
+@media (max-width: 850px) {
+
+    .category-strip-inner {
+        justify-content: flex-start;
+    }
+
 }
