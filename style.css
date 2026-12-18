@@ -2629,3 +2629,150 @@ section[id] {
     }
 
 }
+
+/* D2 DESIGN: uniform drink cards (home) — 18 Dec 2026
+   Same structure/treatment for fountain, Freeze and Refresca
+   cards: equal-height flex cards, one image height, one body
+   padding, one heading/body size, bottom-aligned links.
+   CSS only — no content, price, schema or URL changes. */
+
+.drink-grid,
+.freeze-grid,
+.refresh-grid {
+    gap: 22px;
+    align-items: stretch;
+}
+
+.drink-card,
+.freeze-card,
+.refresh-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+    padding: 0;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--white);
+    box-shadow: 0 7px 25px rgba(48, 24, 65, 0.055);
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.drink-card:hover,
+.freeze-card:hover,
+.refresh-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+}
+
+/* One image height/treatment across all three card types */
+.drink-image,
+.freeze-visual,
+.refresh-card img.refresh-photo {
+    flex: 0 0 auto;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 0;
+    display: block;
+}
+
+.freeze-visual img.freeze-photo,
+.drink-image img.drink-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* One body padding; refresh cards have no body wrapper, so
+   their text elements get the same inset via margins */
+.drink-content,
+.freeze-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 22px;
+}
+
+.refresh-card h3,
+.refresh-card p,
+.refresh-card strong,
+.refresh-card .card-link {
+    margin-left: 22px;
+    margin-right: 22px;
+}
+
+.refresh-card h3 {
+    margin-top: 18px;
+}
+
+.refresh-card .card-link {
+    margin-bottom: 22px;
+}
+
+/* One heading/body treatment */
+.drink-content h3,
+.freeze-body h3,
+.refresh-card h3 {
+    font-size: 1.05rem;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+}
+
+.drink-content p,
+.freeze-body p,
+.refresh-card p {
+    margin-top: 9px;
+    color: var(--gray);
+    font-size: 0.8rem;
+    line-height: 1.55;
+}
+
+/* Links pinned to the card bottom so rows line up */
+.drink-content .card-link,
+.freeze-body .card-link,
+.refresh-card .card-link {
+    margin-top: auto;
+    padding-top: 16px;
+}
+
+@media (max-width: 850px) {
+
+    .drink-image,
+    .freeze-visual,
+    .refresh-card img.refresh-photo {
+        height: 200px;
+    }
+
+}
+
+@media (max-width: 560px) {
+
+    .drink-image {
+        height: 150px;
+    }
+
+    .freeze-visual,
+    .refresh-card img.refresh-photo {
+        height: 190px;
+    }
+
+    .drink-content,
+    .freeze-body {
+        padding: 16px;
+    }
+
+    .refresh-card h3,
+    .refresh-card p,
+    .refresh-card strong,
+    .refresh-card .card-link {
+        margin-left: 16px;
+        margin-right: 16px;
+    }
+
+    .refresh-card .card-link {
+        margin-bottom: 16px;
+    }
+
+}
